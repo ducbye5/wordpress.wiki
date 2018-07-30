@@ -58,6 +58,7 @@ $args = array(
     'relation' => 'AND',                      //(string) - Mối quan hệ giữa các tham số bên trong, AND hoặc OR
 
       array(
+
         'taxonomy' => 'color',                //(string) - Tên của taxonomy
 
         'field' => 'slug',                    //(string) - Loại field cần xác định term của taxonomy, sử dụng 'id' hoặc 'slug'
@@ -66,12 +67,11 @@ $args = array(
 
         'include_children' => true,           //(bool) - Lấy category con, true hoặc false
 
-        'operator' => 'IN'                    //(string) - Toán tử áp dụng cho mảng tham số này. Sử dụng 'IN' hoặc 'NOT 
-IN'
-
+        'operator' => 'IN'                    //(string) - Toán tử áp dụng cho mảng tham số này. Sử dụng 'IN' hoặc 'NOT IN'
       ),
 
       array(
+
         'taxonomy' => 'actor',
 
         'field' => 'id',
@@ -116,13 +116,13 @@ IN'
 
     http://codex.wordpress.org/Class_Reference/WP_Query#Password_Parameters
 
-    'has_password' => true,                 //(bool) - Lấy các bài viết có đặt password
+    'has_password' => true,       //(bool) - Lấy các bài viết có đặt password
 
-                                              //true bài viết có pass 
+                                  //true bài viết có pass 
 
-                                              //false bài viết không có pass
+                                  //false bài viết không có pass
 
-                                              //null Mặc định nó sẽ lấy toàn bộ post có pass và không có pass
+                                 //null Mặc định nó sẽ lấy toàn bộ post có pass và không có pass
 
     'post_password' => 'multi-pass',          //(string) - show posts with a particular password (available with Version 3.9)
 
@@ -184,16 +184,16 @@ IN'
 
     'paged' => get_query_var('paged'),      //(int) - Số trang hiện tại.
 
-                                            //NOTE: Sử dụng get_query_var('page') nếu bạn cần sử dụng nó ở một Custom Page Template
+     //NOTE: Sử dụng get_query_var('page') nếu bạn cần sử dụng nó ở một Custom Page Template
     										// http://codex.wordpress.org/Function_Reference/next_posts_link#Usage_when_querying_the_loop_with_WP_Query
 
-                                            // http://codex.wordpress.org/Pagination#Troubleshooting_Broken_Pagination
+    // http://codex.wordpress.org/Pagination#Troubleshooting_Broken_Pagination
 
-    'offset' => 3,                          // (int) - Số bài viết trước đó mà bạn muốn bỏ qua.
+    'offset' => 3,   // (int) - Số bài viết trước đó mà bạn muốn bỏ qua.
 
-                                            // Warning: Thiết lập này sẽ làm cho phần phân trang bị lỗi, xem thêm: http://codex.wordpress.org/Making_Custom_Queries_using_Offset_and_Pagination
+                    // Warning: Thiết lập này sẽ làm cho phần phân trang bị lỗi, xem thêm: http://codex.wordpress.org/Making_Custom_Queries_using_Offset_and_Pagination
 
-    										// Nếu tham số 'posts_per_page' có giá trị là -1 thì offset sẽ bị bỏ qua.
+    		    // Nếu tham số 'posts_per_page' có giá trị là -1 thì offset sẽ bị bỏ qua.
                                             
     'page' => get_query_var('page'),        // (int) - Số trang hiện tại sử dụng cho Custom Page Template.
                                             
@@ -203,51 +203,53 @@ IN'
 
     http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters
 
-    'order' => 'DESC',                      //(string) - Thiết lập hiển thị tăng dần hay giảm dần.
+    'order' => 'DESC',          //(string) - Thiết lập hiển thị tăng dần hay giảm dần.
 
-                                              //Possible Values:
+                                //Possible Values:
 
-                                              //'ASC' - Hiển thị kiểu tăng dần (1, 2, 3; a, b, c).
+                                //'ASC' - Hiển thị kiểu tăng dần (1, 2, 3; a, b, c).
 
-                                              //'DESC' - Hiển thị kiểu giảm dần (3, 2, 1; c, b, a).
+                                //'DESC' - Hiển thị kiểu giảm dần (3, 2, 1; c, b, a).
 
-    'orderby' => 'date',                    //(string) - Thiết lập loại dữ liệu sẽ được sắp xếp dựa vào. Mặc định nó sẽ là tham số 'date' để dựa vào ngày đăng bài.
+    'orderby' => 'date',        //(string) - Thiết lập loại dữ liệu sẽ được sắp xếp dựa vào. Mặc định nó sẽ là tham số 'date' để dựa vào ngày đăng bài.
 
-                                              //Possible Values:
+                               //Possible Values:
 
-                                              //'none' - Không sắp xếp
+                               //'none' - Không sắp xếp
 
-                                              //'ID' - Sắp xếp bởi ID bài viết
+                               //'ID' - Sắp xếp bởi ID bài viết
 
-                                              //'author' - Sắp xếp bởi tác giả
+                               //'author' - Sắp xếp bởi tác giả
 
-                                              //'title' - Sắp xếp bởi tiêu đề
+                              //'title' - Sắp xếp bởi tiêu đề
 
-                                              //'name' - Sắp xếp bởi slug
+                               //'name' - Sắp xếp bởi slug
 
-                                              //'date' - Sắp xếp bởi ngày tháng
+                               //'date' - Sắp xếp bởi ngày tháng
 
-                                              //'modified' - Sắp xếp bởi ngày cập nhật
+                               //'modified' - Sắp xếp bởi ngày cập nhật
 
-                                              //'parent' - Sắp xếp bởi ID của page mẹ
+                               //'parent' - Sắp xếp bởi ID của page mẹ
 
-                                              //'rand' - Sắp xếp ngaẫu nhiên
+                              //'rand' - Sắp xếp ngaẫu nhiên
 
-                                              //'comment_count' - Sắp xếp bởi số lượng bình luận
+                               //'comment_count' - Sắp xếp bởi số lượng bình luận
 
-                                              //'menu_order' - Sắp xếp bởi thứ tự của trang
+                              //'menu_order' - Sắp xếp bởi thứ tự của trang
 
-                                              //'meta_value' - Sắp xếp bởi giá trị meta data
+                              //'meta_value' - Sắp xếp bởi giá trị meta data
 
-                                              //'meta_value_num' - Sắp xếp bởi giá trị dạng số tự nhiên của meta data
+                              //'meta_value_num' - Sắp xếp bởi giá trị dạng số tự nhiên của meta data
 																							 
 - Date Parameters - Lấy bài viết trong khoảng thời gian cố định
 
     http://codex.wordpress.org/Class_Reference/WP_Query#Date_Parameters
 
-    'date_query' => array(                  //(array) - Date parameters (available with Version 3.7).
+    'date_query' => array( //(array) - Date parameters (available with Version 3.7).
 
-                                              //these are super powerful. check out the codex for more comprehensive code examples http://codex.wordpress.org/Class_Reference/WP_Query#Date_Parameters
+                          //these are super powerful. check out the codex for more comprehensive code examples 
+
+http://codex.wordpress.org/Class_Reference/WP_Query#Date_Parameters
 
       array(
 
