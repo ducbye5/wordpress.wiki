@@ -3,6 +3,14 @@
 ### Hiển thị title : the_title()
 - parameter :  
 
+### Kiểm tra tồn tại ảnh : has_post_thumbnail()
+- parameter :
+
+### Hiển thị ảnh : the_post_thumbnail()
+- parameter :
+  + '(size ảnh)' : Hiện thị ảnh theo kích thước bao nhiêu
+  + 'thumbnail' : Hiện thị theo kích thước được setup trong site admin
+
 ### Hiển thị nội dung : the_content()
 - parameter : 
 
@@ -23,8 +31,18 @@
 - parameter : 
 
 ### Hiển thị ngày tạo : get_the_date()
-- parameter : 
+- parameter  
 
 ### Hiển thị list category của bài viết : get_the_category_list()
 - parameter : 
   + '(kí tự bất gì)' : kí tự ngăn cách giữa các category
+
+### Kiểm tra tồn tại tag : has_tag()
+- parameter :
+
+### Hiển thị tag của post : get_the_tag_list()
+- parameter :
+  + '(kí tự bất kì)' : kí tự ngăn cách giữa các tag
+
+### Kiểm tra post có password : post_password_required()
+- parameter :
