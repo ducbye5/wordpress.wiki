@@ -9,7 +9,9 @@
 ### Hiển thị ảnh : the_post_thumbnail()
 - parameter :
   + '(size ảnh)' : Hiện thị ảnh theo kích thước bao nhiêu
-  + 'thumbnail' : Hiện thị theo kích thước được setup trong site admin
+  + 'thumbnail' : Hiện thị theo kích thước được setup trong site admin là Thumbnail size
+  + 'medium' : Hiện thị theo kích thước được setup trong site admin là Medium size
+  + 'large' : Hiện thị theo kích thước được setup trong site admin là Large size
 
 ### Hiển thị nội dung : the_content()
 - parameter : 
